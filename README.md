@@ -17,7 +17,7 @@ The tool is read-only. It does not create, modify, or delete AWS resources.
 Clone the repository, then install the package from its root directory:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Yogananth-r/vpc_ip_inventory
 cd vpc-ip-inventory
 python -m pip install .
 ```
