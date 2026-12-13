@@ -1,0 +1,1 @@
+"""AWS VPC subnet IPv4 inventory."""
