@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vpc-ip-inventory"
-version = "0.1.0"
-description = "Show used and available IPv4 addresses by AWS subnet"
+version = "1.0.0"
+description = "Show IPv4 usage by AWS subnet and list free IP addresses"
 requires-python = ">=3.9"
-dependencies = ["boto3>=1.28"]
+dependencies = ["boto3>=1.28", "openpyxl>=3.1"]
 
 [project.scripts]
 vpc-ip-inventory = "vpc_ip_inventory.cli:main"
